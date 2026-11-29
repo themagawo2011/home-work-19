@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.divbox1{
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.divbox2{
+    width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.divbox3{
+    display: flex;
+    gap: 28px;
+}
+
+.abox1{
+    color: #9A9AA5;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.abox2{
+    color: #1A1A1A;
+    font-size: 11px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.abox3{
+    color: #1A1A1A;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
