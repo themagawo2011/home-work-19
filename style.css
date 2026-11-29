@@ -153,3 +153,46 @@
     color: #9A9AA5;
     font-size: 12px;
 }
+
+.divbox10{
+    width: 100%;
+    padding-top: 55px;
+    padding-bottom: 60px;
+    background-color: #1A1A1A;
+}
+
+.hbox2{
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.divbox11{
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.divbox12{
+    width: 250px;
+}
+
+.hbox3{
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.pbox3{
+    margin-top: 12px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.pbox4{
+    margin-top: 10px;
+    color: #9A9AA5;
+    font-size: 12px;
+    line-height: 18px;
+}
