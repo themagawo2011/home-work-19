@@ -196,3 +196,31 @@
     font-size: 12px;
     line-height: 18px;
 }
+
+.divbox13{
+    width: 100%;
+    padding-top: 50px;
+}
+
+.divbox14{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hbox4{
+    color: #1A1A1A;
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.imgbox5{
+    width: 24px;
+    height: 24px;
+}
+
+.pbox5{
+    margin-top: 14px;
+    color: #1A1A1A;
+    font-size: 14px;
+}
